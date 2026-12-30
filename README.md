@@ -7,6 +7,7 @@ An MCP (Model Context Protocol) server — plus ready-to-install agent skills an
 **Core rule:** it never generates, guesses, or reconstructs bibliographic metadata. Every BibTeX entry comes verbatim from upstream scholarly infrastructure.
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=verified-bibtex&config=eyJjb21tYW5kIjoidXZ4IiwiYXJncyI6WyJ2ZXJpZmllZC1iaWJ0ZXgtbWNwIl19)
+[![JonasDeSchouwer/verified-bibtex-mcp MCP server](https://glama.ai/mcp/servers/JonasDeSchouwer/verified-bibtex-mcp/badges/score.svg)](https://glama.ai/mcp/servers/JonasDeSchouwer/verified-bibtex-mcp)
 
 ---
 
@@ -145,6 +146,15 @@ Fetch verbatim BibTeX from DOI content negotiation (`doi.org`) or arXiv (`arxiv.
 | :--- | :--- | :--- | :--- |
 | `identifier` | `string` | *(required)* | DOI (`10.1145/2629489`), DOI URL, arXiv ID (`2212.04089`, `arXiv:2212.04089v2`, `hep-th/9901001`), or arXiv URL |
 | `citation_key` | `string \| null` | `null` | Optional custom BibTeX key (replaces only the citation key; all metadata fields stay verbatim) |
+
+---
+
+## Try It on Glama
+
+You can inspect **`verified-bibtex-mcp`** on the [Glama MCP server directory](https://glama.ai/mcp/servers/JonasDeSchouwer/verified-bibtex-mcp) before installing it to:
+
+- browse the server's tools and check its [quality score](https://glama.ai/mcp/servers/JonasDeSchouwer/verified-bibtex-mcp/score)
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
