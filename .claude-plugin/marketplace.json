@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "verified-bibtex-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Search Crossref and OpenAlex for scholarly papers and fetch verified BibTeX directly from DOI and arXiv infrastructure.",
       "author": {
         "name": "Jonas De Schouwer",

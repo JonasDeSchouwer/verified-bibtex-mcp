@@ -2,6 +2,11 @@
 
 All notable changes to `verified-bibtex-mcp` will be documented in this file.
 
+## [0.1.1] - 2026-12-30
+
+### Fixed
+- Surface actionable validation and upstream API error messages directly to MCP clients via `ToolError` instead of being masked as generic tool crashes by `mcp` 2.x.
+
 ## [0.1.0] - 2026-12-30
 
 ### Added

@@ -3,7 +3,7 @@
   "name": "io.github.JonasDeSchouwer/verified-bibtex-mcp",
   "title": "Verified BibTeX",
   "description": "Search Crossref & OpenAlex and fetch verified BibTeX from DOI and arXiv infrastructure.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/JonasDeSchouwer/verified-bibtex-mcp",
   "repository": {
     "url": "https://github.com/JonasDeSchouwer/verified-bibtex-mcp",
@@ -21,7 +21,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "verified-bibtex-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"

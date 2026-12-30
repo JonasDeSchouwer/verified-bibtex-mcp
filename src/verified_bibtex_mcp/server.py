@@ -5,10 +5,11 @@ from __future__ import annotations
 from typing import Any, Literal
 
 from mcp.server.mcpserver import MCPServer
+from mcp.server.mcpserver.exceptions import ToolError
 from mcp.types import ToolAnnotations
 
 from verified_bibtex_mcp import __version__
-from verified_bibtex_mcp.clients import REPO_URL, fetch_bibtex, search_papers
+from verified_bibtex_mcp.clients import REPO_URL, UpstreamError, fetch_bibtex, search_papers
 
 SERVER_INSTRUCTIONS = (
     "Use these tools whenever searching for scholarly papers or adding/checking BibTeX citations. "
@@ -62,13 +63,16 @@ def search_paper(
         Dictionary containing deduplicated paper matches with title, doi, arxiv_id,
         authors, year, venue, type, citation_count, and sources.
     """
-    return search_papers(
-        query,
-        author=author,
-        year=year,
-        limit=limit,
-        source=source,
-    )
+    try:
+        return search_papers(
+            query,
+            author=author,
+            year=year,
+            limit=limit,
+            source=source,
+        )
+    except (ValueError, UpstreamError) as exc:
+        raise ToolError(str(exc)) from exc
 
 
 @mcp.tool(
@@ -94,7 +98,10 @@ def get_bibtex(
     Returns:
         Official BibTeX entry string retrieved from doi.org or arxiv.org.
     """
-    return fetch_bibtex(identifier, citation_key=citation_key)
+    try:
+        return fetch_bibtex(identifier, citation_key=citation_key)
+    except (ValueError, UpstreamError) as exc:
+        raise ToolError(str(exc)) from exc
 
 
 def main() -> None:

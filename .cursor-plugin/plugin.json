@@ -1,7 +1,7 @@
 {
   "name": "verified-bibtex-mcp",
   "displayName": "Verified BibTeX",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search Crossref and OpenAlex for scholarly papers and fetch verified BibTeX directly from DOI and arXiv infrastructure — never hallucinated.",
   "author": {
     "name": "Jonas De Schouwer",
