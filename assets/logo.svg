@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Verified BibTeX logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <!-- BibTeX curly braces -->
+  <path d="M92 64 C74 64 68 74 68 92 L68 112 C68 122 62 128 52 128 C62 128 68 134 68 144 L68 164 C68 182 74 192 92 192"
+        fill="none" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 64 C182 64 188 74 188 92 L188 112 C188 122 194 128 204 128 C194 128 188 134 188 144 L188 164 C188 182 182 192 164 192"
+        fill="none" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Verification badge & check -->
+  <circle cx="128" cy="128" r="36" fill="url(#badge)"/>
+  <path d="M112 128 L123 139 L145 116"
+        fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

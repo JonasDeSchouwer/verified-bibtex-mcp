@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "verified-bibtex-mcp",
+  "description": "Verified BibTeX MCP server and citation skill for hallucination-free academic references.",
+  "owner": {
+    "name": "Jonas De Schouwer",
+    "url": "https://github.com/JonasDeSchouwer"
+  },
+  "plugins": [
+    {
+      "name": "verified-bibtex-mcp",
+      "version": "0.1.0",
+      "description": "Search Crossref and OpenAlex for scholarly papers and fetch verified BibTeX directly from DOI and arXiv infrastructure.",
+      "author": {
+        "name": "Jonas De Schouwer",
+        "url": "https://github.com/JonasDeSchouwer"
+      },
+      "homepage": "https://github.com/JonasDeSchouwer/verified-bibtex-mcp",
+      "repository": "https://github.com/JonasDeSchouwer/verified-bibtex-mcp",
+      "license": "MIT",
+      "category": "research",
+      "keywords": [
+        "bibtex",
+        "citations",
+        "crossref",
+        "openalex",
+        "doi",
+        "arxiv",
+        "latex",
+        "mcp"
+      ],
+      "source": "./"
+    }
+  ]
+}

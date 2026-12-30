@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.JonasDeSchouwer/verified-bibtex-mcp",
+  "title": "Verified BibTeX",
+  "description": "Search Crossref & OpenAlex and fetch verified BibTeX from DOI and arXiv infrastructure.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/JonasDeSchouwer/verified-bibtex-mcp",
+  "repository": {
+    "url": "https://github.com/JonasDeSchouwer/verified-bibtex-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/JonasDeSchouwer/verified-bibtex-mcp/main/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "verified-bibtex-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CROSSREF_MAILTO",
+          "description": "Optional contact email added to the Crossref and OpenAlex polite-pool User-Agent header.",
+          "isRequired": false,
+          "isSecret": false,
+          "placeholder": "you@example.com"
+        },
+        {
+          "name": "OPENALEX_API_KEY",
+          "description": "Optional free OpenAlex API key for a dedicated daily quota.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

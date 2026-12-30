@@ -1,0 +1,16 @@
+---
+description: Require verified Crossref/OpenAlex lookup and official DOI/arXiv BibTeX retrieval whenever adding, editing, or checking citations in BibTeX, LaTeX, or academic manuscripts
+globs: ["**/*.bib", "**/*.tex", "**/*.qmd", "**/*.rmd"]
+alwaysApply: false
+---
+
+# Verified BibTeX Citation Policy
+
+When adding, updating, or checking academic references:
+
+1. **Never write BibTeX entries, DOIs, arXiv IDs, author lists, venues, or publication years from memory.**
+2. **Search first with `search_paper`** (using `author` and `year` filters when a title is ambiguous) to locate the authoritative DOI or arXiv ID.
+   - Check `venue`, `type`, and `citation_count` to prefer the peer-reviewed published record over a preprint when both exist, unless the user explicitly wants the preprint.
+3. **Fetch exact BibTeX with `get_bibtex`** using the verified DOI or arXiv ID.
+   - Pass `citation_key` only if you want to match the project's existing key convention; do not hand-edit retrieved author names, titles, venues, years, or DOIs.
+4. **If no authoritative DOI or arXiv record exists** (e.g., a dataset, website, or unpublished technical report), inform the user explicitly rather than inventing identifiers or bibliographic fields.
